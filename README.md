@@ -1,5 +1,4 @@
 # asa-dll-tx
-# asa_dll_tx
 dll_tx: transmit chain. Sub-blocks: tx_mapper, tx_slot_seq, tx_hdr_gen, tx_assembler.
 
 Part of the ASA Data Link Layer (spec v2.0, chapter 5), SystemVerilog-2012.
